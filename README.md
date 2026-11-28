@@ -1,6 +1,8 @@
 <div align="center">
 
-![Banner](1792309462164.jpg)
+<img src="1795844390343.gif" alt="LAB: Design Patterns com Java — Consolidando Conhecimento & Melhores Práticas" title="LAB: Design Patterns com Java — Consolidando Conhecimento & Melhores Práticas" width="100%">
+
+</div>
 
 # 🚀 Design Patterns com Java & Spring Framework
 
