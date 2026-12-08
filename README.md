@@ -1,15 +1,45 @@
- <div align="center">
+
+<div align="center">
 
 <img src="1795844390343.gif" alt="LAB Design Patterns com Java — Consolidando Conhecimento e Melhores Práticas" width="100%">
 
 # 🚀 DESIGN PATTERNS COM JAVA
-### Spring Framework · Engenharia de Software · Governança 4.0
 
-**Landing Page Interativa | Arquitetura | Qualidade de Software**
+**Arquitetura de Software · Padrões GoF · Engenharia de Software · Governança 4.0**
 
 Desenvolvimento de uma interface web moderna para apresentação de padrões de projeto, com foco em organização arquitetural, reutilização de código e qualidade de entrega.
 
 </div>
+
+---
+
+<div align="center">
+
+<a href="https://nextjs.org/">
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=FFFFFF" alt="Next.js">
+</a>
+<a href="https://react.dev/">
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+</a>
+<a href="https://www.typescriptlang.org/">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript">
+</a>
+<a href="https://tailwindcss.com/">
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS">
+</a>
+<a href="https://pnpm.io/">
+<img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=FFFFFF" alt="pnpm">
+</a>
+<a href="https://vercel.com/">
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel">
+</a>
+<a href="https://github.com/features/actions">
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=FFFFFF" alt="GitHub Actions">
+</a>
+
+</div>
+
+---
 
 ### 📌 Sobre o Projeto
 
@@ -24,9 +54,7 @@ A aplicação apresenta os conceitos clássicos de padrões de projeto GoF, orga
 <div align="center">
 
 <a href="https://design-patterns-rosy.vercel.app">
-
-<img src="https://img.shields.io/badge/ACESSAR_LANDING_PAGE-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar Landing Page">
-
+<img src="https://img.shields.io/badge/ACESSAR_LANDING_PAGE-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Acessar Landing Page">
 </a>
 
 </div>
@@ -34,89 +62,171 @@ A aplicação apresenta os conceitos clássicos de padrões de projeto GoF, orga
 ### 🧩 Padrões de Projeto Abordados
 
 | Padrão | Aplicação conceitual |
-|---|---|
+|:---|:---|
 | **Singleton** | Controle de instância única |
 | **Strategy** | Encapsulamento de estratégias comportamentais |
 | **Facade** | Simplificação da interação com subsistemas |
 
-### ⚙️ Stack Tecnológica
+### ⚙️ Organização da Stack
 
 <div align="center">
 
-**FRONTEND & DESENVOLVIMENTO**
-
-<a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"></a>
-<a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"></a>
-<a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"></a>
-<a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"></a>
-
-**DEPENDÊNCIAS & INFRAESTRUTURA**
-
-<a href="https://pnpm.io/"><img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white" alt="pnpm"></a>
-<a href="https://vercel.com/"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"></a>
-<a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
+| Camada | Tecnologia | Identificação |
+|:---|:---|:---:|
+| Frontend | Next.js e React | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js) |
+| Linguagem | TypeScript | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript) |
+| Estilização | Tailwind CSS | ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss) |
+| Dependências | pnpm | ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm) |
+| Hospedagem e analytics | Vercel | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel) |
+| CI/CD | GitHub Actions | ![Actions](https://img.shields.io/badge/Actions-2088FF?style=flat-square&logo=githubactions) |
 
 </div>
-
-**Organização da stack**
-
-- **Frontend:** Next.js e React.
-- **Linguagem:** TypeScript.
-- **Estilização:** Tailwind CSS.
-- **Gerenciamento de dependências:** pnpm.
-- **Hospedagem e analytics:** Vercel.
-- **Integração e entrega contínua:** GitHub Actions.
 
 ### 🔐 Governança 4.0 | Segurança e Qualidade
 
 O projeto incorpora controles automatizados para fortalecer a integridade do código, a segurança das dependências e a rastreabilidade das entregas.
 
 | Controle | Implementação |
-|---|---|
-| Quality Gate | Instalação reproduzível, auditoria, TypeScript e build |
-| CodeQL | Análise de segurança JavaScript e TypeScript |
-| Gitleaks | Detecção de credenciais expostas no histórico Git |
-| Dependency Refresh | Atualização e correção automatizada de dependências |
-| Menor privilégio | Permissões restritas nos workflows |
-| Rastreabilidade | Registro de commits e execuções |
+|:---|:---|
+| **Quality Gate** | Instalação reproduzível, auditoria, TypeScript e build |
+| **CodeQL** | Análise de segurança JavaScript e TypeScript |
+| **Gitleaks** | Detecção de credenciais expostas no histórico Git |
+| **Dependency Refresh** | Atualização e correção automatizada de dependências |
+| **Menor privilégio** | Permissões restritas nos workflows |
+| **Rastreabilidade** | Registro de commits e execuções |
 
-**Workflows de automação**
+#### ⚡ Workflows de Automação
 
 <div align="center">
 
-<a href="https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/quality-gate.yml"><img src="https://img.shields.io/badge/Quality_Gate-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="Quality Gate"></a>
-<a href="https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/codeql.yml"><img src="https://img.shields.io/badge/CodeQL-6E40C9?style=flat-square&logo=github&logoColor=white" alt="CodeQL"></a>
-<a href="https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/gitleaks.yml"><img src="https://img.shields.io/badge/Gitleaks-DC382D?style=flat-square&logo=security&logoColor=white" alt="Gitleaks"></a>
-<a href="https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/dependency-refresh.yml"><img src="https://img.shields.io/badge/Dependency_Refresh-238636?style=flat-square&logo=dependabot&logoColor=white" alt="Dependency Refresh"></a>
+<a href="https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/quality-gate.yml">
+<img src="https://img.shields.io/badge/QUALITY_GATE-2088FF?style=for-the-badge&logo=githubactions&logoColor=FFFFFF" alt="Quality Gate">
+</a>
+
+<a href="https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/codeql.yml">
+<img src="https://img.shields.io/badge/CODEQL-6E40C9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="CodeQL">
+</a>
+
+<a href="https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/gitleaks.yml">
+<img src="https://img.shields.io/badge/GITLEAKS-DC382D?style=for-the-badge&logo=security&logoColor=FFFFFF" alt="Gitleaks">
+</a>
+
+<a href="https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/dependency-refresh.yml">
+<img src="https://img.shields.io/badge/DEPENDENCY_REFRESH-238636?style=for-the-badge&logo=dependabot&logoColor=FFFFFF" alt="Dependency Refresh">
+</a>
 
 </div>
 
 ### 📚 Referências Técnicas
 
-- [Desafio original DIO — Design Patterns com Java](https://github.com/digitalinnovationone/lab-padroes-projeto-java)
-- [Next.js Documentation](https://nextjs.org/docs)
-- [React Documentation](https://react.dev/learn)
-- [TypeScript Documentation](https://www.typescriptlang.org/docs/)
+| Documentação | Acesso |
+|:---|:---|
+| Desafio original DIO — Design Patterns com Java | [Repositório oficial](https://github.com/digitalinnovationone/lab-padroes-projeto-java) |
+| Next.js | [Documentação oficial](https://nextjs.org/docs) |
+| React | [Documentação oficial](https://react.dev/learn) |
+| TypeScript | [Documentação oficial](https://www.typescriptlang.org/docs/) |
+
+---
 
 ### 👤 Autor
 
 <div align="center">
 
-# Rafael Ornelas Tozato
+## Rafael Ornelas Tozato
 
 **Engenharia de Software · Qualidade Industrial 4.0 · Governança 4.0 · IA Aplicada**
 
-<a href="https://rafael-tozato-hub.vercel.app/"><img src="https://img.shields.io/badge/Hub_Profissional-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Hub Profissional"></a>
-<a href="https://tozato-ai-core.vercel.app/"><img src="https://img.shields.io/badge/Tozato_AI_Core-Acessar-E9D5FF?style=flat-square&logo=vercel&logoColor=581C87&labelColor=FAF5FF" alt="Tozato AI Core"></a>
-<a href="https://www.linkedin.com/in/rafaeltozato81"><img src="https://img.shields.io/badge/LinkedIn-Perfil-BAE6FD?style=flat-square&logo=linkedin&logoColor=0C4A6E&labelColor=F0F9FF" alt="LinkedIn"></a>
-<a href="https://github.com/Rafael-TOZATO"><img src="https://img.shields.io/badge/GitHub-Repositórios-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="GitHub"></a>
-<a href="https://medium.com/@ornelas.tozato"><img src="https://img.shields.io/badge/Medium-Artigos-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Medium"></a>
-<a href="https://dev.to/rafaeltozato"><img src="https://img.shields.io/badge/DEV-Community-E2E8F0?style=flat-square&logo=devdotto&logoColor=1E293B&labelColor=F8FAFC" alt="DEV Community"></a>
-<a href="https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209"><img src="https://img.shields.io/badge/Microsoft_Learn-Perfil-E0F2FE?style=flat-square&logo=microsoft&logoColor=0369A1&labelColor=F0F9FF" alt="Microsoft Learn"></a>
-<a href="mailto:ornelas.tozato@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-FECDD3?style=flat-square&logo=gmail&logoColor=881337&labelColor=FFF1F2" alt="E-mail"></a>
+Especialista em Qualidade e P&D | Engenharia Química
 
-[Currículo Executivo](Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato.pdf) · [Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato)
+---
 
-**Desenvolvimento, qualidade e governança aplicados à engenharia de software.**
+#### 🌐 Portfólio e Plataformas Profissionais
+
+<table align="center">
+<tr>
+<td align="center" width="50%">
+
+**Hub Profissional**
+
+<a href="https://rafael-tozato-hub.vercel.app/">
+<img src="https://img.shields.io/badge/ACESSAR_HUB-2563EB?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Hub Profissional">
+</a>
+
+</td>
+<td align="center" width="50%">
+
+**Tozato AI Core**
+
+<a href="https://tozato-ai-core.vercel.app/">
+<img src="https://img.shields.io/badge/ACESSAR_AI_CORE-7C3AED?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="Tozato AI Core">
+</a>
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+**LinkedIn**
+
+<a href="https://www.linkedin.com/in/rafaeltozato81">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn">
+</a>
+
+</td>
+<td align="center">
+
+**GitHub**
+
+<a href="https://github.com/Rafael-TOZATO">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub">
+</a>
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+**Medium**
+
+<a href="https://medium.com/@ornelas.tozato">
+<img src="https://img.shields.io/badge/MEDIUM-000000?style=for-the-badge&logo=medium&logoColor=FFFFFF" alt="Medium">
+</a>
+
+</td>
+<td align="center">
+
+**DEV Community**
+
+<a href="https://dev.to/rafaeltozato">
+<img src="https://img.shields.io/badge/DEV_COMMUNITY-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=FFFFFF" alt="DEV Community">
+</a>
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+**Microsoft Learn**
+
+<a href="https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209">
+<img src="https://img.shields.io/badge/MICROSOFT_LEARN-0078D4?style=for-the-badge&logo=microsoft&logoColor=FFFFFF" alt="Microsoft Learn">
+</a>
+
+</td>
+<td align="center">
+
+**E-mail profissional**
+
+<a href="mailto:ornelas.tozato@gmail.com">
+<img src="https://img.shields.io/badge/CONTATO-EA4335?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="E-mail">
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+**Rafael Tozato | Tecnologia · Qualidade · Engenharia · Inovação**
 
 </div>
