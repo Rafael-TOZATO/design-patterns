@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="1795844390343.gif" alt="LAB Design Patterns com Java — Consolidando Conhecimento e Melhores Práticas" width="100%">
@@ -8,10 +7,6 @@
 **Arquitetura de Software · Padrões GoF · Engenharia de Software · Governança 4.0**
 
 Desenvolvimento de uma interface web moderna para apresentação de padrões de projeto, com foco em organização arquitetural, reutilização de código e qualidade de entrega.
-
-</div>
-
----
 
 <div align="center">
 
@@ -38,8 +33,6 @@ Desenvolvimento de uma interface web moderna para apresentação de padrões de 
 </a>
 
 </div>
-
----
 
 ### 📌 Sobre o Projeto
 
@@ -126,8 +119,6 @@ O projeto incorpora controles automatizados para fortalecer a integridade do có
 | React | [Documentação oficial](https://react.dev/learn) |
 | TypeScript | [Documentação oficial](https://www.typescriptlang.org/docs/) |
 
----
-
 ### 👤 Autor
 
 <div align="center">
@@ -137,8 +128,6 @@ O projeto incorpora controles automatizados para fortalecer a integridade do có
 **Engenharia de Software · Qualidade Industrial 4.0 · Governança 4.0 · IA Aplicada**
 
 Especialista em Qualidade e P&D | Engenharia Química
-
----
 
 #### 🌐 Portfólio e Plataformas Profissionais
 
@@ -225,8 +214,3 @@ Especialista em Qualidade e P&D | Engenharia Química
 </tr>
 </table>
 
----
-
-**Rafael Tozato | Tecnologia · Qualidade · Engenharia · Inovação**
-
-</div>
