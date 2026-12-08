@@ -2,97 +2,107 @@
 
 <img src="1795844390343.gif" alt="LAB Design Patterns com Java — Consolidando Conhecimento e Melhores Práticas" width="100%">
 
-# Design Patterns com Java & Spring Framework
+# 🚀 DESIGN PATTERNS COM JAVA
+### Spring Framework · Engenharia de Software · Governança 4.0
 
-**Landing Page Interativa | Engenharia de Software | Governança 4.0**
+**Landing Page Interativa | Arquitetura | Qualidade de Software**
 
-Desenvolvimento de uma interface web para apresentação do desafio de Design Patterns, com foco em arquitetura, organização de código, experiência visual e qualidade de entrega.
+Desenvolvimento de uma interface web moderna para apresentação de padrões de projeto, com foco em organização arquitetural, reutilização de código e qualidade de entrega.
 
 </div>
 
-## 📌 Sobre o Projeto
+### 📌 Sobre o Projeto
 
 Este repositório contém a landing page interativa desenvolvida para apresentar o desafio de projeto da **Digital Innovation One — DIO**, relacionado a Design Patterns com Java e Spring Framework.
 
-A aplicação apresenta os conceitos de padrões de projeto GoF, organizando o conteúdo em uma interface web moderna, responsiva e estruturada.
+A aplicação apresenta os conceitos clássicos de padrões de projeto GoF, organizados em uma interface web moderna, responsiva e estruturada.
 
-**Escopo técnico:** este repositório concentra a implementação da interface web e sua infraestrutura de entrega. Não contém a implementação de um backend Java/Spring.
+**Escopo técnico:** este repositório concentra a implementação da interface web e sua infraestrutura de entrega. Não contém implementação de backend Java/Spring.
 
-## 🌐 Demonstração Online
+### 🌐 Demonstração Online
 
 <div align="center">
 
-### Acesse a aplicação
+<a href="https://design-patterns-rosy.vercel.app">
 
-[**VISUALIZAR LANDING PAGE NA VERCEL**](https://design-patterns-rosy.vercel.app)
+<img src="https://img.shields.io/badge/ACESSAR_LANDING_PAGE-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar Landing Page">
+
+</a>
 
 </div>
 
-## 🧩 Padrões de Projeto Abordados
+### 🧩 Padrões de Projeto Abordados
 
-| Padrão | Conceito |
+| Padrão | Aplicação conceitual |
 |---|---|
 | **Singleton** | Controle de instância única |
 | **Strategy** | Encapsulamento de estratégias comportamentais |
 | **Facade** | Simplificação da interação com subsistemas |
 
-## 🛠️ Stack Tecnológica
+### ⚙️ Stack Tecnológica
 
 <div align="center">
 
-### Tecnologias utilizadas
+**FRONTEND & DESENVOLVIMENTO**
 
 <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"></a>
 <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"></a>
 <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"></a>
 <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"></a>
+
+**DEPENDÊNCIAS & INFRAESTRUTURA**
+
 <a href="https://pnpm.io/"><img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white" alt="pnpm"></a>
 <a href="https://vercel.com/"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"></a>
 <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
 
 </div>
 
-### Organização tecnológica
+**Organização da stack**
 
 - **Frontend:** Next.js e React.
 - **Linguagem:** TypeScript.
 - **Estilização:** Tailwind CSS.
 - **Gerenciamento de dependências:** pnpm.
 - **Hospedagem e analytics:** Vercel.
-- **Automação e integração contínua:** GitHub Actions.
+- **Integração e entrega contínua:** GitHub Actions.
 
-## 🔐 Governança 4.0 — Segurança e Qualidade
+### 🔐 Governança 4.0 | Segurança e Qualidade
 
 O projeto incorpora controles automatizados para fortalecer a integridade do código, a segurança das dependências e a rastreabilidade das entregas.
 
 | Controle | Implementação |
 |---|---|
-| Quality Gate | Instalação reproduzível, auditoria de dependências, TypeScript e build |
+| Quality Gate | Instalação reproduzível, auditoria, TypeScript e build |
 | CodeQL | Análise de segurança JavaScript e TypeScript |
 | Gitleaks | Detecção de credenciais expostas no histórico Git |
 | Dependency Refresh | Atualização e correção automatizada de dependências |
 | Menor privilégio | Permissões restritas nos workflows |
-| Rastreabilidade | Histórico de commits e execuções no GitHub Actions |
+| Rastreabilidade | Registro de commits e execuções |
 
-### Workflows de automação
-
-- [Quality Gate](https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/quality-gate.yml)
-- [CodeQL](https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/codeql.yml)
-- [Gitleaks](https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/gitleaks.yml)
-- [Dependency Refresh](https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/dependency-refresh.yml)
-
-## 📚 Referências
-
-- [Repositório original do desafio DIO — Design Patterns com Java](https://github.com/digitalinnovationone/lab-padroes-projeto-java)
-- [Documentação Next.js](https://nextjs.org/docs)
-- [Documentação React](https://react.dev/learn)
-- [Documentação TypeScript](https://www.typescriptlang.org/docs/)
-
-## 👤 Autor
+**Workflows de automação**
 
 <div align="center">
 
-### Rafael Ornelas Tozato
+<a href="https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/quality-gate.yml"><img src="https://img.shields.io/badge/Quality_Gate-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="Quality Gate"></a>
+<a href="https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/codeql.yml"><img src="https://img.shields.io/badge/CodeQL-6E40C9?style=flat-square&logo=github&logoColor=white" alt="CodeQL"></a>
+<a href="https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/gitleaks.yml"><img src="https://img.shields.io/badge/Gitleaks-DC382D?style=flat-square&logo=security&logoColor=white" alt="Gitleaks"></a>
+<a href="https://github.com/Rafael-TOZATO/design-patterns/actions/workflows/dependency-refresh.yml"><img src="https://img.shields.io/badge/Dependency_Refresh-238636?style=flat-square&logo=dependabot&logoColor=white" alt="Dependency Refresh"></a>
+
+</div>
+
+### 📚 Referências Técnicas
+
+- [Desafio original DIO — Design Patterns com Java](https://github.com/digitalinnovationone/lab-padroes-projeto-java)
+- [Next.js Documentation](https://nextjs.org/docs)
+- [React Documentation](https://react.dev/learn)
+- [TypeScript Documentation](https://www.typescriptlang.org/docs/)
+
+### 👤 Autor
+
+<div align="center">
+
+# Rafael Ornelas Tozato
 
 **Engenharia de Software · Qualidade Industrial 4.0 · Governança 4.0 · IA Aplicada**
 
@@ -106,10 +116,6 @@ O projeto incorpora controles automatizados para fortalecer a integridade do có
 <a href="mailto:ornelas.tozato@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-FECDD3?style=flat-square&logo=gmail&logoColor=881337&labelColor=FFF1F2" alt="E-mail"></a>
 
 [Currículo Executivo](Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato.pdf) · [Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato)
-
-</div>
-
-<div align="center">
 
 **Desenvolvimento, qualidade e governança aplicados à engenharia de software.**
 
